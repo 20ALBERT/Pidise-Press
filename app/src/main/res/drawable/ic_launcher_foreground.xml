@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle gold emblem ring -->
+    <path
+        android:pathData="M54,24A30,30 0,1 1,53.99 24Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66E5BA5E"
+        android:fillColor="#00000000" />
+    <!-- Rising flame / beacon of knowledge above open book -->
+    <path
+        android:fillColor="#E5BA5E"
+        android:pathData="M54,32 C56,36 60,39.5 60,44 C60,47.5 57.3,50 54,50 C50.7,50 48,47.5 48,44 C48,39.5 52,36 54,32 Z" />
+    <!-- Inner flame highlight -->
+    <path
+        android:fillColor="#FFF2CC"
+        android:pathData="M54,38 C55.2,40.4 57,42 57,44.4 C57,46.2 55.6,47.5 54,47.5 C52.4,47.5 51,46.2 51,44.4 C51,42 52.8,40.4 54,38 Z" />
+    <!-- Open book left page -->
+    <path
+        android:fillColor="#F8F9FB"
+        android:pathData="M52.5,56 C46.5,53.2 38,53 31,55 L31,73 C38,71 46.5,71.2 52.5,74 Z" />
+    <!-- Open book right page -->
+    <path
+        android:fillColor="#F8F9FB"
+        android:pathData="M55.5,56 C61.5,53.2 70,53 77,55 L77,73 C70,71 61.5,71.2 55.5,74 Z" />
+    <!-- Gold book spine/base bar -->
+    <path
+        android:fillColor="#C4932F"
+        android:pathData="M29,74.5 C38,72.2 46.5,72.5 54,76 C61.5,72.5 70,72.2 79,74.5 L79,77.5 C70,75.2 61.5,75.5 54,79 C46.5,75.5 38,75.2 29,77.5 Z" />
+</vector>
